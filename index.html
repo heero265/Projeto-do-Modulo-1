@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="por-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo I - Primeiros Passos com HTML</title>
+
+
+
+
+    <style>
+        blockquote {
+            background: grey;
+            padding: 15px;
+            margin-left: 0px;
+            border-left: royalblue solid 5px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <!--
+    
+    Utilizar no texto:
+
+    <hr>: mostra um linha horizontal para separar conteudo.
+    <font>: passou a não ser mais usado no html 5;
+    <del>: um risco na palavra;
+    <abbr>: mostra a descrição do acrônimo.
+
+    Fazer ancoragem.
+
+
+    No índice, coloque o nome de cada aula e explique em baixo o que entendeu:
+
+
+    1. Introdução ao HTML:
+
+    <h1> até <h6>: usadas para definir títulos em HTML.
+    <p>: define paragrafo, 
+    <blockquote>: usada para fazer citação.
+    <ol>: lista ordenada
+    <ul>: lista não ordenada
+    <li>: item da lista
+    <a>: define um hyperlink, atributo: href: especifica a url da página; target="_blank": abre o documento linkado em outra aba no navegador.
+
+
+    2. Formulários:
+
+    <form>
+    <input>
+    <checkbox> <radio>
+    <button>
+    <select>
+    <textarea>
+
+
+    3. Formatações: 
+    
+    <b>
+    <sub>: H<sub>2</sub>O.
+    <sup>: 2<sup>2</sup>=4.
+    <mark>: o texto fica marcado, 
+    <small>: o texto fica pequeno, 
+    <i>: o texto fica em itálico
+    <u>: o texto fica sublinhado, 
+    <strong>: o texto fica em negrito.
+
+    font color, div, span, fieldsets, embeds, iframes.    
+
+
+    4. Trabalhando com Mídias:
+
+    <img>
+    <audio>
+    <video>
+    <track>
+    <iframe>
+
+
+    5. Tabelas:
+
+    <table> <tr> <td> <th> <tbody> <thead> <tfoot>
+
+        
+    6. HTML Semântico:
+
+    <img alt="">
+    <main> <header> <footer>
+    <aside> <section> <nav>
+    <article> <bloquote> <q>
+    <figure> <figcaption> <picture>
+
+    
+-->
+
+
+    <h1 id="inicio">Módulo I - Primeiros Passos com HTML</h1>
+    <hr>
+
+    <h2>Índice</h2>
+
+    <ul>
+        <li><a href="#Introdução ao HTML">Introdução ao HTML</a></li>
+        <li><a href="#Formulários">Formulários</a></li>
+        <li><a href="#Formatações">Formatações</a></li>
+        <li><a href="#Trabalhando com Mídias">Trabalhando com Mídias</a></li>
+        <li><a href="#Tabelas">Tabelas</a></li>
+        <li><a href="#HTML Semântico">HTML Semântico</a></li>
+        <li><a href="#Referências">Links de Referências</a></li>
+
+    </ul>
+
+
+    <h2 id="Introdução ao HTML">Introdução ao HTML</h2>
+    <small><a href="#inicio">(Voltar)</a></small>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        HTML é uma linguagem de marcação de hipertexto para páginas web. O HTML organiza as informações de uma página na
+        web para o
+        navegador exibir textos, como elementos, carregar imagens e outros conteúdos. É possível criar um documento com
+        a extensão .html por meio de uma
+        IDE (Ambiente de Desenvolvimento Integrado), por exemplo, o Visual Studio Code, a fim de ser renderizado
+        pelos navegadores.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        Para desenvolver o HTML, é necessário conhecer tags, que são códigos que definem toda a estrutura da página.
+        Será explicada as tags estudadas no curso Primeiros Passos com HTML:
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        As tags &lt;h1&gt; até &lt;h6&gt; são usadas para definir títulos em HTML.<br>
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;p&gt; define o parágrafo.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;blockquote&gt; é usada para fazer citação.<br>
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;ol&gt; faz uma lista ordenada. Tendo que incluir o item da lista dentro da tag &lt;li&gt;.
+        Por exemplo:
+    <ol> <!--lista ordenada -->
+        <li>Item 1</li> <!-- tag de item de lista-->
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ol>
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;ul&gt; faz uma lista não ordenada. Tendo que incluir o item da lista dentro da tag &lt;li&gt;.
+        Por exemplo:
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;a href=" " target="_blank"&gt; define um hyperlink. Seu atributo (href) especifica a url da página.
+        E o atributo (target="_blank") abre o documento linkado em outra aba no navegador.
+    </p>
+
+
+
+
+
+
+
+    
+
+    <h2 id="Formulários">Formulários</h2>
+    <small><a href="#inicio">(Voltar)</a></small>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        Formulários são campos com caixas e botões estruturados para coletar informações
+        em que o usuário preenche com seus dados. Para fazer o formulário abaixo, são usadas as tags:<br><br>
+        &lt;form&gt;: É a tag que define o formulário.<br>
+        &lt;input type="text"&gt;: Exibe um campo de texto para o usuário inserir um dado. <br>
+        &lt;input type="range"&gt;: Exibe um controle deslizante que permite ao usuário selecionar um valor numérico
+        dentro de um intervalo definido.<br>
+        &lt;input type="checkbox&gt;: Permite que o usuário selecione uma ou mais opções do conjunto de escolhas. <br>
+        &lt;input type="radio&gt;: Permite que o usuário selecione somente uma opção do conjunto de escolhas. <br>
+        &lt;input type="button&gt;: Cria um botão clicável.<br>
+        &lt;select&gt;: Permite criar uma caixa de listas para o usuário escolher.<br>
+        &lt;textarea&gt;: Permite criar um campo para o usuário dgitar uma mensagem. <br>
+
+    </p>
+    <br>
+
+    <!--Este é o formulário -->
+    <form name="signup" method="post" autocomplete="off" onsubmit="alert('Formulário enviado')"
+        action="https://meusite.com.br/signup"> <!-- o método post não exibe os dados digitados no campo da url-->
+        <!-- o target _blank abre em outra aba-->
+        Nome: <input type="text" name="name" /> <br>
+        Idade: <input type="number" name="age" /> <br>
+        Senha: <input type="password" name="password" /> <br>
+
+        <!-- button e seus tipos: -->
+
+
+        <button type="submit"> Enviar </button> <br>
+
+        <button type="button" onmouseover="alert('Passei aqui')">Clicável</button><br>
+
+        <button type="reset">Limpar</button><br>
+
+
+        <!-- tag input e seus tipos: -->
+
+
+        <label>Text:</label><input type="text"> <br>
+        <label>Number:</label><input type="number" min="0" max="99"> <br>
+        <label>Range:</label><input type="range" min="0" max="100" value="90"> <br>
+        <label>Color:</label><input type="color"> <br>
+        <label>Email:</label><input type="email"><br>
+        <label>Url:</label><input type="url"><br>
+        <label>Date:</label><input type="date"><br>
+        <label>Week:</label><input type="week"><br>
+        <label>Month:</label><input type="month"><br>
+        <label>File:</label><input type="file" multiple> <br> <!-- multiple: aceita vários arquivos-->
+        <label>Search:</label><input type="search"> <br>
+        <label></label><input type="button" value="Enviar"> <br>
+
+
+
+    </form>
+
+
+
+    <!-- checkbox e radio: -->
+
+    <form method="post">
+
+
+
+        <p>Quais opcionais você deseja?</p>
+
+        <input type="checkbox" disabled name="opcional[]" value="queijo"> + queijo <br>
+        <input type="checkbox" name="opcional[]" value="Calabresa"> + calabresa <br>
+        <input type="checkbox" name="opcional[]" value="Cebola"> + cebola <br>
+        <input type="checkbox" name="opcional[]" value="Azeitona"> + azeitona <br>
+
+        <p>Borda recheada?</p>
+
+        <input type="radio" name="borda" value="sim">Sim<br>
+        <input type="radio" name="borda" value="nao">Não<br>
+
+        <p>Bebida</p>
+
+        <input type="radio" name="bebida" value="suco">Suco<br>
+        <input type="radio" name="bebida" value="refrigerante">Refrigerante<br>
+        <input type="radio" name="bebida" value="agua">Água<br>
+        <input type="radio" name="bebida" value="nenhum">Nenhum<br> <br>
+
+        <button type="submit">Enviar pedido</button>
+
+
+
+    </form>
+
+    <!-- Select e seus tipos:-->
+
+    <form onsubmit="" method="post">
+
+        <label>Nome:</label><input type="text" name="name"><br>
+        <label>Cargo:</label>
+        <select name="role">
+            <option value="">Selecione o cargo</option>
+            <option value="gerente">Gerente</option>
+            <option value="diretor">Diretor</option>
+            <option selected value="presidente">Presidente</option>
+
+
+        </select>
+        <br>
+        <label>Assunto:</label><input type="text" name="subject"><br>
+
+
+        <!-- textarea: -->
+
+        <label>Mensagem:</label>
+        <textarea rows="10" cols="50" name="message"></textarea><br>
+
+        <button type="submit">Enviar</button> <br>
+
+
+    </form>
+
+
+
+
+
+
+
+    <h2 id="Formatações">Formatações </h2>
+    <small><a href="#inicio">(Voltar)</a></small>
+    <p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A formatação refere-se ao uso de tags para estruturar e apresentar o conteúdo de uma página web, tornando-o
+        visualmente claro e organizado.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;i&gt; deixa o texto em <i>itálico</i>.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;u&gt; deixa o texto <u>sublinhado</u>.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;strong&gt; deixa o texto em <strong>negrito</strong>.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;sub&gt; deixa o texto subscrito. Por exemplo: H<sub>2</sub>O.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;sup&gt; deixa o texto sobrescrito. Por exemplo: 2<sup>2</sup>=4.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;mark&gt; deixa o texto <mark>marcado</mark>.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;small&gt; deixa o texto <small>pequeno.</small>
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;span&gt;é usada para destacar a <span style="color: rgb(53, 12, 233);">palavra em azul </span>sem
+        afetar a estrutura do parágrafo.
+    </p>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;div&gt; é usada para agrupar outros elementos HTML e criar seções lógicas em um documento.
+    </p>
+
+
+
+
+
+
+
+
+
+    <h2 id="Trabalhando com Mídias">Trabalhando com Mídias</h2>
+    <small><a href="#inicio">(Voltar)</a></small>
+
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;img&gt; é usada para incorporar imagens em uma página web. É usado o atributo src=" " para chamar a
+        imagem e width para definir o tamanho.
+    </p>
+    <img src="dodge-viper-v10.jpg" width="300" /><br>
+
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;audio&gt; é usada para incorporar áudio em uma página web. É usado o atributo src=" " para chamar o
+        áudio.
+    </p>
+    <audio controls>
+        <source src="The Way We Get By.mp3" />
+    </audio>
+    <br>
+
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;video&gt; é usado para incorporar vídeo em uma página web.
+    </p>
+    <video controls width="320" height="240">
+        <source src="LE SSERAFIM - HOT (English ver.).mp4">
+    </video>
+
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        A tag &lt;iframe&gt; é usada para incorporar outra página HTML dentro de uma página web existente. Para isso, vá
+        no youtube, escolha um vídeo, clique em compartilhar, depois em incorporar, copie o link e cole no seu
+        código-fonte.
+        Além do youtube, também é possível incorporar o iframe do google maps e plataformas de estações de rádio.
+    </p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/bx1Bh8ZvH84?si=qbTXOyZhK-cSogf_"></iframe>
+    <br>
+
+
+
+
+
+
+    <h2 id="Tabelas">Tabelas</h2>
+    <small><a href="#inicio">(Voltar)</a></small>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        Uma tabela consiste em células de linhas e colunas.<br>
+        Para fazer uma tabela, use a tag &lt;td&gt;, que significa "table data" (dados da tabela).<br>
+        O atributo cellspacing define um espaçamento entre as células.<br>
+        O atributo cellpadding é a distancia da borda para o conteúdo.<br>
+        O atributo align, alinha a tabela na tela.<br>
+        Dentro de uma tabela, são usadas as tags &lt;tr&gt;, que define as linhas, e a tag &lt;td&gt;, que define as
+        colunas.<br>
+        Na tag &lt;caption&gt;, faça uma descrição da tabela. <br>
+        A tag &lt;th&gt; é o cabeçalho.
+    </p>
+
+    <table border="1" width="250" cellspacing="5" cellpadding="5" align="left">
+        <caption>Tabela de Idades</caption> <!--tag caption: descrição da tabela-->
+        <thead>
+            <tr> <!-- tr: linha-->
+                <th>Nome</th>
+                <th>Idade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hegel</td> <!-- td: coluna-->
+                <td>38</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>34</td>
+            </tr>
+            <tr>
+                <td>Pedro</td>
+                <td>20</td>
+
+            </tr>
+        </tbody>
+        <tfoot>
+            <td>Total</td>
+            <td>3</td>
+
+        </tfoot>
+
+    </table>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+
+
+    <h2 id="HTML Semântico">HTML Semântico</h2>
+    <small><a href="#inicio">(Voltar)</a></small>
+    <p style="color: red; font-family: verdana; font-size: 100%; margin-left: 20px;">
+        O HTML semântico possibilita que leitores de tela e outros softwares possam interpretar melhor a estrutura da
+        página, para facilitar
+        a navegação de pessoas com deficiência visual ou outras necessidades especiais.<br>
+        Exemplos de tags semânticas:<br><br>
+        &lt;header&gt;: Representa o cabeçalho de uma página ou seção.<br>
+        &lt;nav&gt;: Indica uma área de navegação.<br>
+        &lt;article&gt;: Define um conteúdo independente e autocontido, como um artigo de blog.<br>
+        &lt;section&gt;: Define seções lógicas de conteúdo.<br>
+        &lt;aside&gt;: Indica conteúdo complementar, como barras laterais.<br>
+        &lt;footer&gt;: Representa o rodapé de uma página ou seção.<br>
+        &lt;main&gt;: Delimita o conteúdo principal da página.<br>
+        &lt;figure&gt; e &lt;figcaption&gt;: Usados para imagens e legendas, respectivamente.<br>
+        O atributo <b>alt</b> da tag &lt;img&gt; permite que o programa NVDA leia a frase de uma foto mensagem.<br>
+
+    </p>
+
+    <img src="frase.jpeg" width="100" alt="Antes de tudo, fé. Depois de tudo, gratidão. Boa noite.">
+
+
+    <header>
+        <nav>
+            <ul>
+                <li>Em caso de emergência, ligue:</li>
+                <li><a href="tel:+55190">Telefone</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+
+    <main>
+        <header>Header</header>
+        <footer>
+            <address>Rua das Flores, 123</address>
+        </footer>
+
+
+
+        <figure>
+            <img src="BMW.jpg" width="250" />
+            <figcaption>BMW</figcaption>
+        </figure>
+
+
+
+        <article>
+            <h1>Hunting for Life on Mars by Studying Life on Earth</h1>
+            <p>Artigo publicado em <time datetime>18/10/2021</time></p>
+            <blockquote cite="https://kids.frontiersin.org/articles/10.3389/frym.2021.665529">
+                <p>Cientistas há muito tempo especulam sobre a possibilidade de vida em Marte, devido à proximidade e
+                    algumas similaridades do planeta, com a Terra. A questão permanece em aberto: se existe vida em
+                    Marte atualmente, ou se existiu no passado. </p>
+            </blockquote>
+        </article>
+
+    </main>
+
+
+   
+
+    <h2 id="Referências">Links de Referências</h2>
+    <small><a href="#inicio">(Voltar)</a></small><br><br>
+    <ul>
+        <li><a href="https://www.w3schools.com/html/default.asp" target="_blank">w3schools</a></li>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">MDN Web Docs</a></li>
+    </ul>
+
+
+</body>
+
+</html>
